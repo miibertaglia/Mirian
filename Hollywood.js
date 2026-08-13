@@ -1,3 +1,4 @@
+//I want to visit Hollywood.js, but I need to calculate my salary first.
 const prompt = require ("prompt-sync")();
 
 var horasNormais = parseInt(prompt("Digite a quantidade de horas normais trabalhadas: "));
